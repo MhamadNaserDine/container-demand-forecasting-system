@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.idea/
+models/*.pkl
+models/*.joblib
+data/processed/*.csv

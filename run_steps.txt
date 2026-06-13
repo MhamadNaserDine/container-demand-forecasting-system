@@ -1,0 +1,39 @@
+1. Create virtual environment
+
+python -m venv .venv
+
+2. Activate virtual environment
+
+.venv\Scripts\activate
+
+3. Install requirements
+
+pip install -r requirements.txt
+
+4. Load dataset
+
+python src\load_data.py
+
+5. Clean dataset
+
+python src\clean_data.py
+
+6. Create time series features
+
+python src\feature_engineering.py
+
+7. Train and compare models
+
+python src\train_models.py
+
+8. Generate future forecast
+
+python src\predict_demand.py
+
+9. Run Streamlit dashboard
+
+streamlit run dashboard\app.py
+
+10. Run FastAPI backend
+
+uvicorn api.main:app --reload
